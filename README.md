@@ -30,32 +30,11 @@
 
 ### `// FEATURED BUILDS`
 
-<table>
-  <tr>
-    <td width="50%">
-      <h4 align="center">⚡ <a href="https://github.com/dhanush07-code/dropwave">DropWave</a></h4>
-      <p align="center">Peer-to-peer WebRTC local file transfer & walkie-talkie mesh with 4-digit PIN pairing and zero cloud storage.</p>
-      <p align="center"><code>WebRTC</code> • <code>PeerJS</code> • <code>JavaScript</code></p>
-    </td>
-    <td width="50%">
-      <h4 align="center">🏎️ OVERDRIVE // APEX</h4>
-      <p align="center">Endless 3D WebGL highway sprint racer with procedural Web Audio, slipstream drafting & multiplayer rooms.</p>
-      <p align="center"><code>Three.js</code> • <code>WebGL</code> • <code>PeerJS</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h4 align="center">🎙️ KIO & JARVIS</h4>
-      <p align="center">Offline-capable Telugu & English voice assistant with PC automation, screen vision & Flask web sync.</p>
-      <p align="center"><code>Python</code> • <code>Faster-Whisper</code> • <code>Flask</code></p>
-    </td>
-    <td width="50%">
-      <h4 align="center">🔌 Embedded & Roblox</h4>
-      <p align="center">Arduino ultrasonic passenger counters, salvaged Li-ion power builds & multiplayer Roblox Studio arenas.</p>
-      <p align="center"><code>Arduino</code> • <code>C++</code> • <code>Luau</code></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://github.com/dhanush07-code?tab=repositories">
+    <img src="./projects.svg" width="100%" alt="Featured Builds" />
+  </a>
+</div>
 
 ---
 
@@ -90,4 +69,10 @@
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/dhanush07-code/dhanush07-code/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./footer.svg" width="100%" alt="Footer" />
 </div>
