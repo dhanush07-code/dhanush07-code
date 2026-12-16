@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://dhanush07-code.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-DHANUSH.EXE-090d16?style=for-the-badge&logo=githubpages&logoColor=00f2fe" /></a>
   <a href="https://dhanush07-code.github.io/dropwave/"><img src="https://img.shields.io/badge/LIVE_APP-DROPWAVE-090d16?style=for-the-badge&logo=webrtc&logoColor=00f2fe" /></a>
   <a href="https://instagram.com/dhanushh.07__"><img src="https://img.shields.io/badge/INSTAGRAM-%40DHANUSHH.07__-090d16?style=for-the-badge&logo=instagram&logoColor=00f2fe" /></a>
   <img src="https://komarev.com/ghpvc/?username=dhanush07-code&label=VIEWS&color=00f2fe&style=for-the-badge&base=100" alt="Profile Views" />
@@ -31,7 +32,7 @@
 ### `// FEATURED BUILDS`
 
 <div align="center">
-  <a href="https://github.com/dhanush07-code?tab=repositories">
+  <a href="https://dhanush07-code.github.io/">
     <img src="./projects.svg" width="100%" alt="Featured Builds" />
   </a>
 </div>
