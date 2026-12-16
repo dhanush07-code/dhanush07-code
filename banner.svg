@@ -1,0 +1,35 @@
+<svg width="850" height="190" viewBox="0 0 850 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0d1526" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#4facfe" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00f2fe" stroke-opacity="0.07" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="850" height="190" rx="12" fill="url(#bg)" stroke="#1f2937" stroke-width="1.5" />
+  <rect width="850" height="190" rx="12" fill="url(#grid)" />
+
+  
+  <circle cx="24" cy="22" r="5" fill="#ff5f56" />
+  <circle cx="42" cy="22" r="5" fill="#ffbd2e" />
+  <circle cx="60" cy="22" r="5" fill="#27c93f" />
+  <text x="425" y="26" fill="#64748b" font-family="monospace" font-size="12" text-anchor="middle">dhanush.exe — zsh — 80x24</text>
+  <line x1="0" y1="40" x2="850" y2="40" stroke="#1f2937" stroke-width="1" />
+
+  
+  <text x="425" y="102" fill="url(#accent)" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, sans-serif" font-size="44" font-weight="800" letter-spacing="2" text-anchor="middle">D. DHANUSH</text>
+  
+  
+  <text x="425" y="136" fill="#cbd5e1" font-family="monospace" font-size="15" letter-spacing="1" text-anchor="middle">ECE UNDERGRAD  •  SYSTEMS &amp; FULL-STACK BUILDER</text>
+  
+  
+  <rect x="275" y="158" width="300" height="3" rx="1.5" fill="url(#accent)" />
+</svg>
