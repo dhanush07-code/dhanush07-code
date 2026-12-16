@@ -1,50 +1,73 @@
-<h1 align="center">Hi 👋, I'm D. Dhanush</h1>
-<h3 align="center">ECE Undergrad • Python & Local AI Builder • Web Developer</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:00f2fe,100:4facfe&height=210&section=header&text=D.%20Dhanush&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=ECE%20Undergrad%20%E2%80%A2%20Systems%20%26%20Full-Stack%20Builder&descAlignY=58&descSize=16" width="100%" />
+</div>
 
 <p align="center">
-  <a href="https://instagram.com/dhanushh.07__" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://dhanush07-code.github.io/dropwave" target="_blank">
-    <img src="https://img.shields.io/badge/DropWave_Live-0078D4?style=for-the-badge&logo=webrtc&logoColor=white" alt="DropWave" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1000&color=00F2FE&center=true&vCenter=true&width=550&lines=Building+WebRTC+%26+Peer-to-Peer+Web+Apps;Engineering+Local+AI+%26+Voice+Pipelines;Prototyping+Embedded+Hardware+%26+Circuits" alt="Typing SVG" />
   </a>
 </p>
 
----
-
-### 👨‍💻 About Me
-- 🎓 2nd-year **B.Tech in Electronics & Communication Engineering (ECE)** at Annamacharya Institute of Technology, Tirupati.
-- 🤖 Building local **Python voice assistants** (STT/TTS pipelines) and automation tools.
-- 🌐 Creator of **[DropWave](https://github.com/dhanush07-code/dropwave)** — a peer-to-peer WebRTC file-sharing app with 4-digit PIN pairing.
-- ⚡ Exploring embedded systems, Arduino hardware prototypes, and digital circuits (VHDL).
-
----
-
-### 🛠️ Tech Stack & Tools
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 🚀 Featured Project
-- **[DropWave](https://github.com/dhanush07-code/dropwave):** Fast, local and cross-device P2P file sharing over WebRTC with multi-peer mesh rooms and zero server storage.
-
----
-
-### 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhanush07-code&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhanush's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanush07-code&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <a href="https://instagram.com/dhanushh.07__"><img src="https://img.shields.io/badge/Instagram-%40dhanushh.07__-090d16?style=for-the-badge&logo=instagram&logoColor=00f2fe" /></a>
+  <a href="https://dhanush07-code.github.io/dropwave/"><img src="https://img.shields.io/badge/Live_App-DropWave-090d16?style=for-the-badge&logo=webrtc&logoColor=00f2fe" /></a>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=dhanush07-code&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+---
+
+### `// ABOUT`
+2nd-year **B.Tech Electronics & Communication Engineering** student in Tirupati. I build across the hardware-to-browser boundary—from local Python voice pipelines and Arduino sensor prototypes to zero-server WebRTC apps.
+
+---
+
+### `// FEATURED BUILDS`
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4 align="center">⚡ DropWave</h4>
+      <p align="center">Peer-to-peer WebRTC local file transfer & walkie-talkie mesh with 4-digit PIN pairing.</p>
+      <p align="center"><code>WebRTC</code> • <code>PeerJS</code> • <code>JavaScript</code></p>
+    </td>
+    <td width="50%">
+      <h4 align="center">🎙️ KIO & JARVIS</h4>
+      <p align="center">Offline-capable Telugu & English voice-call assistant pipeline running local speech-to-text & neural TTS.</p>
+      <p align="center"><code>Python</code> • <code>Faster-Whisper</code> • <code>Flask</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4 align="center">🔌 Embedded Prototypes</h4>
+      <p align="center">Microcontroller automation builds, ultrasonic passenger counters, and salvaged Li-ion power systems.</p>
+      <p align="center"><code>Arduino</code> • <code>C++</code> • <code>I2C</code></p>
+    </td>
+    <td width="50%">
+      <h4 align="center">🎮 Roblox Studio Worlds</h4>
+      <p align="center">Interactive multiplayer game loops, physics mechanics, and arena systems.</p>
+      <p align="center"><code>Luau</code> • <code>Roblox Studio</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### `// CORE STACK`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,arduino,git,github,linux,vscode&theme=dark" />
 </p>
+
+---
+
+### `// TELEMETRY`
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=dhanush07-code&show_icons=true&theme=tokyonight&bg_color=090d16&title_color=00f2fe&icon_color=00f2fe&text_color=c9d1d9&border_color=1f2937&hide_border=false" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanush07-code&layout=compact&theme=tokyonight&bg_color=090d16&title_color=00f2fe&text_color=c9d1d9&border_color=1f2937&hide_border=false" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhanush07-code&theme=tokyonight&background=090d16&border=1f2937&stroke=00f2fe&ring=00f2fe&fire=4facfe&currStreakLabel=00f2fe" />
+</div>
